@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #FF90BB;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+section {
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #FF90BB;
+  border-bottom: 2px solid #FF90BB;
+  padding-bottom: 10px;
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #FF90BB;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+button:hover {
+  background-color: #FFC1DA;
+}
+
+button[data-testid="bookItemIsCompleteButton"] {
+  background-color: #28A745;
+}
+
+button[data-testid="bookItemIsCompleteButton"]:hover {
+  background-color: #218838;
+}
+
+button[data-testid="bookItemDeleteButton"] {
+  background-color: #DC3545;
+}
+
+button[data-testid="bookItemDeleteButton"]:hover {
+  background-color: #C82333;
+}
+
+button[data-testid="bookItemEditButton"] {
+  background-color: #FFC107;
+}
+
+button[data-testid="bookItemEditButton"]:hover {
+  background-color: #E0A800;
+}
+
+[data-testid="bookItem"] {
+  background-color: #F9F9F9;
+  border: 1px solid #EEE;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-testid="bookItem"] h3 {
+  margin-top: 0;
+  color: #34495E;
+}
+
+[data-testid="bookItem"] div {
+  margin-top: 10px;
+}
+
+input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+label[for="bookFormIsComplete"] {
+  display: inline;
+}
